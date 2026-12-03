@@ -22,7 +22,7 @@ public class MiracastWidgetProvider extends AppWidgetProvider {
             Intent intent = new Intent(context, MainActivity.class);
             intent.putExtra(MainActivity.EXTRA_WIDGET_LAUNCH, true);
             PendingIntent pendingIntent = PendingIntent.getActivity(context, 0,
-                                                    intent, PendingIntent.FLAG_UPDATE_CURRENT);
+                                                    intent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
 
             final RemoteViews views = new RemoteViews(context.getPackageName(), R.layout.miracast_widget);
             views.setOnClickPendingIntent(R.id.widget_layout_parent, pendingIntent);

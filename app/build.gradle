@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    compileSdkVersion 30
-    buildToolsVersion "30.0.2"
+    namespace 'com.mattgmg.miracastwidget'
+    compileSdk 36
 
     defaultConfig {
         applicationId "com.mattgmg.miracastwidget"
         minSdkVersion 18
-        targetSdkVersion 30
+        targetSdkVersion 36
         multiDexEnabled true
         versionCode 12
         versionName "3.1"
@@ -43,6 +43,6 @@ dependencies {
     testImplementation 'junit:junit:4.13.1'
     androidTestImplementation 'androidx.test.ext:junit:1.1.2'
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.3.0'
-    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:1.1.1'
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.4'
 
 }
